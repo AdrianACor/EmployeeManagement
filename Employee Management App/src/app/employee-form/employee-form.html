@@ -1,0 +1,40 @@
+<div class="ml-4">
+
+<h2 class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">{{isEditing? 'Edit' : 'Create' }} Employee</h2>
+
+<form (ngSubmit)="onSubmit()">
+    <div class="mt-2 max-w-2xs" >
+        <label class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" for="firstName">First Name</label>
+        <div class="flex items-center rounded-md ml-6 bg-white/5 outline-1 -outline-offset-1 outline-gray-400 has-[input:focus-within]:outline-2 has-[input:focus-within]:-outline-offset-2 has-[input:focus-within]:outline-gray-400">
+            <input class="block min-w-0 grow bg-gray-50 py-1.5 pr-3 pl-1 text-base text-gray-500 focus:outline-none sm:text-sm/6" type="text" name="firstName" [(ngModel)]="employee.firstName" />
+        </div>
+    </div>
+    <div class="mt-2 max-w-2xs">
+        <label class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" for="lastName">Last Name</label>
+        <div class="flex items-center rounded-md ml-6 bg-white/5 outline-1 -outline-offset-1 outline-gray-400 has-[input:focus-within]:outline-2 has-[input:focus-within]:-outline-offset-2 has-[input:focus-within]:outline-gray-400">
+            <input class="block min-w-0 grow bg-gray-50 py-1.5 pr-3 pl-1 text-base text-gray-500 focus:outline-none sm:text-sm/6" type="text" name="lastName" [(ngModel)]="employee.lastName" />
+        </div>
+    </div>
+    <div class="mt-2 max-w-2xs">
+        <label class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" for="phone">Phone</label>
+        <div class="flex items-center rounded-md ml-6 bg-white/5 outline-1 -outline-offset-1 outline-gray-400 has-[input:focus-within]:outline-2 has-[input:focus-within]:-outline-offset-2 has-[input:focus-within]:outline-gray-400">
+            <input class="block min-w-0 grow bg-gray-50 py-1.5 pr-3 pl-1 text-base text-gray-500 focus:outline-none sm:text-sm/6" type="text" name="phone" [(ngModel)]="employee.phone" />
+        </div>
+    </div>
+    <div class="mt-2 max-w-2xs">
+        <label class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" for="email">Email</label>
+        <div class="flex items-center rounded-md ml-6 bg-white/5 outline-1 -outline-offset-1 outline-gray-400 has-[input:focus-within]:outline-2 has-[input:focus-within]:-outline-offset-2 has-[input:focus-within]:outline-gray-400">
+            <input class="block min-w-0 grow bg-gray-50 py-1.5 pr-3 pl-1 text-base text-gray-500 focus:outline-none sm:text-sm/6" type="text" name="email" [(ngModel)]="employee.email" />
+        </div>
+    </div>
+    <div class="mt-2 max-w-2xs">
+        <label class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider" for="position">Position</label>
+        <div class="flex items-center rounded-md ml-6 bg-white/5 outline-1 -outline-offset-1 outline-gray-400 has-[input:focus-within]:outline-2 has-[input:focus-within]:-outline-offset-2 has-[input:focus-within]:outline-gray-400">
+            <input class="block min-w-0 grow bg-gray-50 py-1.5 pr-3 pl-1 text-base text-gray-500 focus:outline-none sm:text-sm/6" type="text" name="position" [(ngModel)]="employee.position" />
+        </div>
+    </div>
+    <div class="mt-2 max-w-2xs ml-6">
+        <button class="text-gray-900 bg-white border border-gray-300 focus:outline-none hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-gray-800 dark:text-white dark:border-gray-600 dark:hover:bg-gray-700 dark:hover:border-gray-600 dark:focus:ring-gray-700" type="submit">{{isEditing? 'Edit' : 'Create'}}</button>
+    </div>
+</form>
+</div>

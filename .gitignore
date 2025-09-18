@@ -1,0 +1,60 @@
+# === FRONTEND: Angular ===
+/Employee Management App/node_modules/
+/Employee Management App/dist/
+/Employee Management App/tmp/
+/Employee Management App/out-tsc/
+/Employee Management App/.angular/
+/Employee Management App/.angular-cache/
+/Employee Management App/package-lock.json
+/Employee Management App/yarn.lock
+/Employee Management App/.env
+/Employee Management App/.env.*.local
+
+# === Employee Management API: .NET ===
+/Employee Management API/**/bin/
+/Employee Management API/**/obj/
+/Employee Management API/**/TestResults/
+/Employee Management API/*.user
+/Employee Management API/*.suo
+/Employee Management API/*.userosscache
+/Employee Management API/*.vs/
+/Employee Management API/*.dbmdl
+/Employee Management API/**/*.csproj.user
+/Employee Management API/**/*.sln.docstates
+
+# ASP.NET Secrets (en caso de usar secrets.json)
+/Employee Management API/secrets.json
+
+# === IDEs & Editors ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# === OS Specific ===
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# === Logs ===
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# === Misc ===
+*.tgz
+*.gz
+*.zip
+*.7z
+
+# === Optional: Coverage reports ===
+/Employee Management App/coverage/
+*.lcov
